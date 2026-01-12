@@ -1,0 +1,132 @@
+body {
+    background-color: #0f131a;
+    color: #fdfcff;
+    background: url(../images/bg2.jpg);
+    background-size: cover;
+    font-family: "Roboto Mono", monospace;
+    line-height: 1.4;
+    padding: 16px 24px;
+}
+
+.header {
+    margin: 40px auto;
+    z-index: 99;
+    position: relative;
+    max-width: 700px;
+    
+
+}
+
+.header h1 {
+    margin-bottom: 16px;
+    font-size: 45px; 
+    text-align: center; 
+}
+
+.header .subtitle {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 17px; 
+    
+}
+
+.container {
+    max-width: 1024px;
+    margin: 0 auto;
+    z-index: 99;
+    position: relative;   
+}
+
+.card {
+    border: 1px solid rgba(74, 137, 33, 0.2);
+    border-radius: 16px;
+    padding: 32px;
+    margin-bottom: 32px;
+}
+
+.card-header {
+    margin-bottom: 32px;
+    font-size: 21px;
+    text-align: center;
+    
+
+}
+
+.form-group textarea{
+    background-color: rgba(30, 30, 47, 0.4);
+    color:#ffffff;
+    width: 100%;
+    min-height: 120px;
+    padding:16px;
+    border: 1px solid #be88d2;
+    border-radius: 8px ;
+    font-size: 16px;
+    margin-bottom: 20px;
+    
+}
+
+.form-group textarea:focus {
+    outline: none;
+    border-color: #6d3c9e;
+}
+
+.form-group textarea::placeholder {
+    color: #b09fb9;
+}
+
+.main-card {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background-color: rgba(195, 192, 198, 0.2);
+    border-radius: 16px;
+
+}
+
+.form-group .btn-magic {
+    width: 100%;
+    padding: 16px 32px;
+    background: linear-gradient(90deg,#8c6eb5 0%, #362c51 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.form-group .btn-magic:hover {
+    transform: translateY(-2px);
+}
+
+.preview-card {
+    display: none;
+}
+
+.code-grid {
+    display: flex;
+    gap: 24px;
+}
+
+.code-card {
+    background-color: #282434;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 16px;
+    padding: 24px;
+    width: 50%;
+}
+
+.code-title {
+    font-size: 20px;
+    margin-bottom: 16px;
+
+}
+
+.code-block {
+    background-color: #0a0c10;
+    color: #5eead4;
+    border-radius: 8px;
+    padding:16px;
+    font-size: 14px;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+
+}
+
